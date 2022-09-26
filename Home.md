@@ -1,4 +1,4 @@
-## Welcome to the ISPC-FullStack wiki!
+## Bienvenidos a ISPC-FullStack wiki!
 
 ### Se crea registro de meetings.
 
