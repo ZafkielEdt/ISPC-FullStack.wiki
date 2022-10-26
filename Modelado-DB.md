@@ -6,4 +6,4 @@
 
 ### Modelado relacional
 
-[Diagrama](https://dbdiagram.io/d/63470c4bf0018a1c5fef28a8)
+[Diagrama Modelo Relacional](https://dbdiagram.io/d/63470c4bf0018a1c5fef28a8)
