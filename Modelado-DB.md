@@ -2,9 +2,7 @@
 
 > Nota: Es posible que la imagen tarde en cargar
 
-
-![DER](https://user-images.githubusercontent.com/66887467/198054614-ac17a0e0-d259-451a-8fea-b4dc6ac0b0d0.svg)
-
+![DER](https://user-images.githubusercontent.com/66887467/198056226-8ea6b592-28a8-4ebb-9d24-c719ebfc021f.svg)
 
 ### Modelado relacional
 
