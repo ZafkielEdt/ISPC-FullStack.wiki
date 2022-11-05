@@ -2,11 +2,11 @@
 
 ### 0. [Documentación en GitBook](https://dalet.gitbook.io/destino-cordoba/)
 
-### 1. [Registro de meetings - Daily](https://github.com/FrancoGL/ISPC-FullStack/wiki/Daily-(registro-de-meetings))
+### 1. [Daily](https://github.com/FrancoGL/ISPC-FullStack/wiki/Daily-(registro-de-meetings))
 
-### 2. [Retrospectiva del Sprint 0](https://github.com/FrancoGL/ISPC-FullStack/wiki/Ceremonia-restrospectiva-grupal---sprint-0)
+### 2. [Retrospectivas](https://github.com/FrancoGL/ISPC-FullStack/wiki/Retrospectivas)
 
-### 3. [Retrospectiva del Sprint 1](https://github.com/FrancoGL/ISPC-FullStack/wiki/Ceremonia-restrospectiva-grupal-sprint-1)
+### 3. [Review](https://github.com/FrancoGL/ISPC-FullStack/wiki/Review)
 
 ### 4. [Diseño y Site Map](https://github.com/FrancoGL/ISPC-FullStack/wiki/Diseño-y-Site-Map)
 
