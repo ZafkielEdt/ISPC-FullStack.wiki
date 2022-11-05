@@ -4,8 +4,8 @@
 
 ## Retrospectiva Sprint 1
 
-[Enlace Retrospectiva 1](https://ideaboardz.com/for/Mini%20Devs/4678272)
+* [Enlace Retrospectiva 1](https://ideaboardz.com/for/Mini%20Devs/4678272)
 
 ## Retrospectiva Sprint 2
 
-[Enlace Retrospectiva 2](https://ideaboardz.com/for/Sprint%202/4713536)
+* [Enlace Retrospectiva 2](https://ideaboardz.com/for/Sprint%202/4713536)
