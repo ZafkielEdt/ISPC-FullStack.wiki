@@ -13,3 +13,5 @@
 ### 5. [Modelado DB](https://github.com/FrancoGL/ISPC-FullStack/wiki/Modelado-DB)
 
 ### 6. [Diagrama de clases](https://github.com/FrancoGL/ISPC-FullStack/wiki/Diagrama-de-clases)
+
+### 7. [Diagrama de Caso De Uso](https://github.com/FrancoGL/ISPC-FullStack/wiki/7.-Diagrama-de-Caso-De-Uso)
