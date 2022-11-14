@@ -1,5 +1,15 @@
 ## Bienvenidos a ISPC-FullStack wiki!
 
+# Sitio Institucional
+
+* [Destino Córdoba](https://destinocordoba.live/)
+
+# Presentacion Final
+
+* [Video Presentación Final del Proyecto](https://youtu.be/FqCpN1RqXVk)
+
+## Contenido de la wiki
+
 ### 0. [Documentación en GitBook](https://dalet.gitbook.io/destino-cordoba/)
 
 ### 1. [Daily](https://github.com/FrancoGL/ISPC-FullStack/wiki/1.-Daily-(registro-de-meetings))
