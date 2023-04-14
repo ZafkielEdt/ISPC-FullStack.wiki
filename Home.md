@@ -2,11 +2,11 @@
 
 # Sitio Institucional
 
-* [Destino Córdoba](https://destinocordoba.live/)
+* [Próximamente](https://github.com/FrancoGL/ISPC-FullStack/)
 
 # Presentacion Final
 
-* [Video Presentación Final del Proyecto](https://drive.google.com/file/d/17HdMBv2dHKikaG4WSfD_FzyYWRj_cwu6/view?usp=sharing)
+* [Próximamente]()
 
 ## Contenido de la wiki
 
