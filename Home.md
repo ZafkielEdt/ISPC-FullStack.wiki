@@ -25,3 +25,5 @@
 ### 6. [Diagrama de clases](https://github.com/FrancoGL/ISPC-FullStack/wiki/6.-Diagrama-de-clases)
 
 ### 7. [Diagrama de Caso De Uso](https://github.com/FrancoGL/ISPC-FullStack/wiki/7.-Diagrama-de-Caso-De-Uso)
+
+### 8. [Bitácora](https://github.com/FrancoGL/ISPC-FullStack/wiki/8.-Bit%C3%A1cora) 
