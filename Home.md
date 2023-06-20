@@ -6,7 +6,7 @@
 
 # Presentacion Final
 
-* [Próximamente]()
+* [Link al drive](https://drive.google.com/file/d/1Wx3rTkSA0D3BSW5QcbW_qzRgsEZRBYce/view?usp=sharing)
 
 ## Contenido de la wiki
 
